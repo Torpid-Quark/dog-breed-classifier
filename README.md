@@ -40,7 +40,7 @@ The core of this project is a CNN model trained via **supervised learning** on a
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/abdulrehmandev/dog-breed-classifier.git](https://github.com/abdulrehmandev/dog-breed-classifier.git)
+    git clone [https://github.com/Torpid-Quark/dog-breed-classifier.git](https://github.com/abdulrehmandev/dog-breed-classifier.git)
     cd dog-breed-classifier
     ```
 
