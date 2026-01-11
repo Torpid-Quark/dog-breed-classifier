@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="../static/index.css" />
+        <link rel="shortcut icon" href="../static/dog-favicon.png" type="image/x-icon">
+        <title>Prediction</title>
+    </head>
+    <body>
+        <header class="header">
+            <nav class="header-navigation">
+                <ul class="header__nav">
+                    <li><a href="/" class="nav-link">Home</a></li>
+                    <li>
+                        <a
+                            href="https://www.kaggle.com/competitions/dog-breed-identification/data"
+                            class="nav-link"
+                            target="_blank"
+                            >Dataset</a
+                        >
+                    </li>
+                    <li><a href="/predict" class="nav-link">Predict</a></li>
+                    <li><a href="/details" class="nav-link">Details</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="prediction-body">
+            <img
+                src="{{img}}"
+                alt="Dog Image"
+                class="prediction-img"
+            />
+            <div class="prediction-table">
+                <h1 class="prediction-title">Prediction</h1>
+                <div class="row">
+                    <p class="value-title">Dog Breed</p>
+                    <p class="value-count">{{breed}}</p>
+                </div>
+                <div class="row">
+                    <p class="value-title">Probability Percentage</p>
+                    <p class="value-count">{{perc}}</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="/predict" class="back-link predict-submit-btn">Back</a>
+    </body>
+</html>
